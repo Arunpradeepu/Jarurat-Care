@@ -1,0 +1,2 @@
+.child1,.child2{width:50%}.parent{align-items:center;display:flex;justify-content:center;width:100%}@media(max-width:600px){.parent{align-items:center;display:block;justify-content:center}.child1,.child2{margin-left:20%}}
+/*# sourceMappingURL=main.f6378af5.css.map*/
