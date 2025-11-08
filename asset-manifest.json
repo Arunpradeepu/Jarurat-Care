@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/Jarurat-Care/static/css/main.f6378af5.css",
-    "main.js": "/Jarurat-Care/static/js/main.e85141e9.js",
+    "main.js": "/Jarurat-Care/static/js/main.968ee0c9.js",
     "static/js/453.1bd559a2.chunk.js": "/Jarurat-Care/static/js/453.1bd559a2.chunk.js",
     "index.html": "/Jarurat-Care/index.html",
     "main.f6378af5.css.map": "/Jarurat-Care/static/css/main.f6378af5.css.map",
-    "main.e85141e9.js.map": "/Jarurat-Care/static/js/main.e85141e9.js.map",
+    "main.968ee0c9.js.map": "/Jarurat-Care/static/js/main.968ee0c9.js.map",
     "453.1bd559a2.chunk.js.map": "/Jarurat-Care/static/js/453.1bd559a2.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f6378af5.css",
-    "static/js/main.e85141e9.js"
+    "static/js/main.968ee0c9.js"
   ]
 }
